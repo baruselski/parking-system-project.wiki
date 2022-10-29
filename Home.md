@@ -1,1 +1,1 @@
-Welcome to the parking-system-project wiki!
+This is the wiki documentation page for a parking barrier system project.
