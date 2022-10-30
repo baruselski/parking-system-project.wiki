@@ -1,1 +1,0 @@
-This is the wiki documentation page for a parking barrier system project.
